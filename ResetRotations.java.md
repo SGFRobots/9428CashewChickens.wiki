@@ -1,6 +1,6 @@
 # ResetRotations.java
 This command resets the rotation of our encoders to zero. Useful when getting the zero position and calculating the offset for the robot. 
-
+## `public class ResetRotations`
 - `public ResetRotations` - initilizes the subsystem passed through, used later to reset the encoders to zero.
 - `public void initalize()` - Runs when the command is first called, resets the encoders to zero.
 - `public void execute()` - Runs after the command is initialized. Required in every command, but is not used here. 
