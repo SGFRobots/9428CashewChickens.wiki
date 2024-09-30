@@ -6,7 +6,7 @@ Module.java contains all the programming for each of our swerve modules. A modul
 The beginning of the class just initializes the variables we will use later on in the file. 
 
 ## `public Module(int pDrivePort...)`
-This function sets the variables initialized earlier to their initial values. 
+This function serves as the constructor and sets the variables initialized earlier to their initial values. 
 
 - `mDriveMotor` - The drive motor used for this module.
 - `mTurnMotor` - The turning motor used for this module. 
