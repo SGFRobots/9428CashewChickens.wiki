@@ -29,3 +29,9 @@ Note: The last two variables are created solely for the simulation, which does n
 - `turningPID.enableContinuousInput` - Enables continuous input on the turning PId controller between negative PI and positive PI. This minimizes the rotations to 180 degrees. 
 - `drivingPID` - Creates a new PID controller for the driving motor with the kp set to 1, the ki set to 1, and the kd set to 1. 
 - `currentState` - A new swerve module state consisting of the max angular speed in radians per second, and a new Rotation2D of the current angle in radians. 
+
+## `public double getAbsoluteEncoderRad()`
+This function gets the angle of the absolute encoder in radians. 
+It does this by taking the value of the supply voltage of the absolute encoder and dividing that by the five volt voltage. This returns the percentage of the rotation. We then take that and multiply that by 2, then by PI, which converts it to radians. Then we minus that angle by the absolute encoder offset, and multiply it by -1 if the absolute encoder is reversed. 
+## `public SwerveModulePosition getPosition()`
+This function returns all possible data about the current position of the robot as a SwerveModulePosition. It returns the `driveDistance` and the `turnDistance` (as a Rotation2D).
